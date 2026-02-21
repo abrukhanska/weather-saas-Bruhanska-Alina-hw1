@@ -1,0 +1,7 @@
+Flask==3.0.2
+uWSGI==2.0.23
+requests
+google-generativeai
+typing-extensions
+jupyter
+notebook
